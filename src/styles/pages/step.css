@@ -1,10 +1,119 @@
-/* 단계별 학습 상세 페이지 */
-.step-detail .page {
+.page-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 0px;
+}
+
+/* Step 상세 페이지 */
+.step1 .page {
   --page-padding-x: clamp(16px, calc((100vw - var(--content-width)) / 2), 120px);
   padding-bottom: 60px;
 }
 
-.lesson-content h3 {
+.step1-services {
+  margin-block: 8px 16px;
+  padding-inline-start: 1.5em;
+  list-style: none;
+}
+
+.step2 .page {
+  --page-padding-x: clamp(16px, calc((100vw - var(--content-width)) / 2), 120px);
+  padding-bottom: 60px;
+}
+
+.step2-services {
+  margin-block: 8px 16px;
+  padding-inline-start: 1.5em;
+  list-style: disc;
+}
+
+.step2-services li + li {
+  margin-top: 8px;
+}
+
+.step2-steps {
+  margin-block: 8px 16px;
+  padding-inline-start: 1.5em;
+  list-style: decimal;
+}
+
+.step2-steps li + li {
+  margin-top: 20px;
+}
+
+/* Step 3 상세 페이지 */
+.step3 .page {
+  --page-padding-x: clamp(16px, calc((100vw - var(--content-width)) / 2), 120px);
+  padding-bottom: 60px;
+}
+
+.step3 .page-title__desc {
+  min-height: 34px;
+}
+
+/* 기본 = 모바일·태블릿: 제목 아래 일반 상자로 (본문을 가리지 않게) */
+.step3-toc {
+  padding: 8px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-8);
+  background: var(--color-bg);
+}
+
+#step3-toc-title {
+  color: var(--color-heading);
+  font-weight: 700;
+}
+
+.step3-toc .toc-list {
+  display: grid;
+  gap: 4px;
+  margin-top: 8px;
+}
+
+.step3-toc .toc-link {
+  display: block;
+  padding: 4px 8px;
+  border-radius: var(--radius-8);
+}
+
+.step3-toc .toc-link:hover,
+.step3-toc .toc-link:focus-visible,
+.step3-toc .is-active-link {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+@media (min-width: 960px) {
+  .step3 .page {
+    width: calc(100% - 256px);
+    margin-inline-end: 256px;
+  }
+
+  /* 960px 이상: 오른쪽 빈 칸에 고정 (기존 값 그대로) */
+  .step3-toc {
+    position: fixed;
+    z-index: 2;
+    inset-block-start: calc(var(--header-height) + 12px);
+    inset-inline-end: 16px;
+    max-width: min(240px, calc(100% - 32px));
+    max-height: calc(100dvh - var(--header-height) - 24px);
+    overflow: auto;
+  }
+}
+
+/* 기본 = 모바일 (601px 이상은 아래 미디어 쿼리) */
+.step3 .step3-section--text {
+  min-height: 150px;
+}
+
+.step3 .content-section__body {
+  min-height: 34px;
+}
+
+.step1-lesson h3,
+.step2-lesson h3,
+.step3-lesson h3 {
   margin: 24px 0 8px;
   color: var(--color-heading);
   font-size: var(--fs-19);
@@ -37,7 +146,9 @@
   list-style: disc;
 }
 
-.lesson-content hr {
+.step1-lesson hr,
+.step2-lesson hr,
+.step3-lesson hr {
   margin: 24px 0;
   border: 0;
   border-top: 1px solid var(--color-border);
@@ -50,7 +161,24 @@
   overflow-wrap: anywhere;
 }
 
-.lesson-comparison {
+/* 기본 = 모바일: 프롬프트 글과 복사 버튼을 세로로 */
+.step3 .prompt-box {
+  min-height: 157px;
+  padding-inline-end: clamp(20px, 3.5vw, 50px);
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+}
+
+.step3 .prompt-box .btn {
+  align-self: flex-end;
+}
+
+.step3 .step3-lesson .prompt-box {
+  min-height: 0;
+}
+
+.step3-comparison {
   width: 100%;
   margin-block: 8px 16px;
   border-collapse: collapse;
@@ -71,42 +199,15 @@
   background: var(--color-bg-sub);
 }
 
-@media (max-width: 600px) {
-  .step-detail .header {
-    padding-inline: 16px;
+/* 601px 이상: 원래 값 (헤더·푸터는 공통 header.css, footer.css가 처리) */
+@media (min-width: 601px) {
+  .step3 .step3-section--text {
+    min-height: 238px;
   }
 
-  .step-detail .header__logo {
-    margin-left: -26px;
-  }
-
-  .step-detail .header__logo img {
-    height: 52px;
-  }
-
-  .step-detail .header__nav {
-    gap: 12px;
-  }
-
-  .step-detail .header__link {
-    font-size: var(--fs-13);
-  }
-
-  .step-detail .footer {
-    padding-inline: 16px;
-  }
-
-  .step-detail .footer__links {
-    flex-wrap: wrap;
-  }
-
-  .lesson-content .prompt-box {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 12px;
-  }
-
-  .lesson-content .prompt-box .btn {
-    align-self: flex-end;
+  .step3 .prompt-box {
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
   }
 }
