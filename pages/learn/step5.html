@@ -9,50 +9,49 @@
     <link rel="stylesheet" href="/src/styles/components.css" />
     <link rel="stylesheet" href="/src/styles/pages/step.css" />
   </head>
-  <body>
+  <body class="step-detail">
     <!--Header (현재 메뉴: learn) -->
     <header id="header" data-active="learn"></header>
 
     <main id="main" class="page page--detail">
-      <!-- PAGE 3-5. AI 단계학습 — Step 5 상세 -->
-      <nav class="breadcrumb">단계별 학습 &gt; Step 5</nav>
-      <h1 data-step="5">AI 심화 기능 활용</h1>
-      <p class="step-desc"><!-- TODO: 한 줄 설명 --></p>
+      <div class="page-title">
+        <nav class="page-title__path" aria-label="현재 위치">
+          <a href="/pages/learn/index.html">AI 단계별 학습</a>
+          <span aria-hidden="true">›</span>
+          <span aria-current="page">AI 심화 기능 활용</span>
+        </nav>
+        <h1 class="page-title__heading" data-step="5">AI 심화 기능 활용</h1>
+        <p class="page-title__desc">파일 분석, 이미지 생성, 웹 검색을 활용하고, 스킬과 에이전트로 반복 작업을 자동화하는 방법을 알아봐요.</p>
+      </div>
 
       <nav class="step-toc" aria-labelledby="step-toc-title">
         <p class="step-toc__title" id="step-toc-title">목차</p>
         <div class="step-toc__list"></div>
       </nav>
 
-      <!-- Box(기본) -->
-      <section class="step-section">
-        <h2 id="file-and-data-analysis">1. 파일 분석 및 데이터 처리</h2>
-        <div class="step-section__body"><!-- TODO: 본문 --></div>
+      <section class="content-section">
+        <h2 class="content-section__heading" id="file-and-data-analysis">① 파일 분석 및 데이터 처리</h2>
+        <div class="content-section__body"><!-- TODO: 본문 --></div>
       </section>
-      <!-- Box(기본) -->
-      <section class="step-section">
-        <h2 id="image-and-content-generation">2. 이미지 및 콘텐츠 생성</h2>
-        <div class="step-section__body"><!-- TODO: 본문 --></div>
+      <section class="content-section">
+        <h2 class="content-section__heading" id="image-and-content-generation">② 이미지 및 콘텐츠 생성</h2>
+        <div class="content-section__body"><!-- TODO: 본문 --></div>
       </section>
-      <!-- Box(기본) -->
-      <section class="step-section">
-        <h2 id="web-search-and-tools">3. 웹 검색 및 외부 도구 연동</h2>
-        <div class="step-section__body"><!-- TODO: 본문 --></div>
+      <section class="content-section">
+        <h2 class="content-section__heading" id="web-search-and-tools">③ 웹 검색 및 외부 도구 연동</h2>
+        <div class="content-section__body"><!-- TODO: 본문 --></div>
       </section>
-      <!-- Box(기본) -->
-      <section class="step-section">
-        <h2 id="skills">4. 스킬(Skills)을 활용한 작업 자동화</h2>
-        <div class="step-section__body"><!-- TODO: 본문 --></div>
+      <section class="content-section">
+        <h2 class="content-section__heading" id="skills">④ 스킬(Skills)을 활용한 작업 자동화</h2>
+        <div class="content-section__body"><!-- TODO: 본문 --></div>
       </section>
-      <!-- Box(기본) -->
-      <section class="step-section">
-        <h2 id="ai-agents">5. AI 에이전트(Agent)의 개념과 활용</h2>
-        <div class="step-section__body"><!-- TODO: 본문 --></div>
+      <section class="content-section">
+        <h2 class="content-section__heading" id="ai-agents">⑤ AI 에이전트(Agent)의 개념과 활용</h2>
+        <div class="content-section__body"><!-- TODO: 본문 --></div>
       </section>
-      <!-- Box(기본) -->
-      <section class="step-section">
-        <h2 id="workflow-automation">6. 반복 작업 자동화 및 업무 효율화</h2>
-        <div class="step-section__body"><!-- TODO: 본문 --></div>
+      <section class="content-section">
+        <h2 class="content-section__heading" id="workflow-automation">⑥ 반복 작업 자동화 및 업무 효율화</h2>
+        <div class="content-section__body"><!-- TODO: 본문 --></div>
       </section>
 
       <!-- 학습 완료 / 다음 단계 버튼 (Button primary) -->
