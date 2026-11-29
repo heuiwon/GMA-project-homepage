@@ -1,61 +1,95 @@
 <!doctype html>
 <html lang="ko">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>글쓰기 | AIMaster</title>
-  <link rel="stylesheet" href="/src/styles/reset.css" />
-  <link rel="stylesheet" href="/src/styles/variables.css" />
-  <link rel="stylesheet" href="/src/styles/components.css" />
-  <link rel="stylesheet" href="/src/styles/pages/study.css" />
-</head>
-<body>
-  <!-- 공통 컴포넌트: Header (현재 메뉴: study) -->
-  <header id="header" data-active="study"></header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>글쓰기 | AIMaster</title>
+    <link rel="stylesheet" href="/src/styles/reset.css" />
+    <link rel="stylesheet" href="/src/styles/variables.css" />
+    <link rel="stylesheet" href="/src/styles/components.css" />
+    <link rel="stylesheet" href="/src/styles/pages/study.css" />
+  </head>
+  <body>
+    <!-- 공통 컴포넌트: Header (현재 메뉴: study) -->
+    <header id="header" data-active="study"></header>
 
-  <main class="page" id="main">
-    <!-- PAGE 7. 학업에 활용하기 — 상세: 학술적 글쓰기 (대학 글쓰기·논문) -->
-    <div class="page-title">
-      <nav class="page-title__path" aria-label="현재 위치">
-        <a href="./index.html">학업에 활용하기</a>&gt; 학술적 글쓰기
-      </nav>
-      <h1 class="page-title__heading">학술적 글쓰기</h1>
-      <p class="page-title__desc">~~~</p>
-    </div>
+    <main class="page page--detail" id="main">
+      <!-- PAGE 7. 학업에 활용하기 — 상세: 학술적 글쓰기 (대학 글쓰기·논문) -->
+      <div class="page-title">
+        <nav class="page-title__path" aria-label="현재 위치"><a href="./index.html">학업에 활용하기</a>&gt; 학술적 글쓰기</nav>
+        <h1 class="page-title__heading">학술적 글쓰기</h1>
+        <p class="page-title__desc">AI와 함께 주제를 떠올리고, 자료를 정리하고, 글을 써보세요</p>
+      </div>
 
-    <!-- 1. 활용 상황 설명 (Box 기본) -->
-    <section class="content-section content-section--steps" id="how-to">
+      <!-- 1. 활용 상황 설명 (Box 기본) -->
+      <section class="content-section" id="situation">
+        <h2 class="content-section__heading">① 활용 상황 설명</h2>
+        <div class="content-section__body">
+          <p>
+            레포트 주제가 떠오르지 않을 때, 영어 논문을 빨리 이해해야 할 때, 글의 첫 문장을 어떻게 시작할지 막막할 때 AI를 활용할 수 있어요.
+            흩어진 아이디어를 정리하거나, 다 쓴 글의 어색한 표현을 다듬을 때도 도움을 받아 보세요.
+          </p>
+          <p>⚠️AI가 준 결과는 완성본이 아니라 초안이에요. 생각하고 판단하고 최종 문장을 쓰는 건 직접 하세요.</p>
+          <p>⚠️강의계획서나 교수님 공지에서 AI 사용 범위를 먼저 확인하세요.</p>
+        </div>
+      </section>
+
+      <!-- 2. 활용 방법: Step별 방법 + 예시 프롬프트(Box 연한 배경 + 복사하기 Button primary)
+            + 주의사항 및 검증 방법 -->
+
+      <section class="content-section content-section--steps" id="how-to">
       <h2 class="content-section__heading">② 활용 방법</h2>
       <ol class="section" role="list">
         <li class="usage-step">
-          <div class="prompt-box prompt-box--fill">
-            <p class="prompt-box__text">나는 대학교 {{학년}}학년이고 {{과목}}을 듣고 있어. 사진의 문제({{문제_유형}})를 풀다가 막혔어.
-답이나 전체 풀이는 아직 알려주지 말고, 첫 단계에서 어떤 걸 생각해야 하는지 힌트만 줘.</p>
-            <button type="button" class="btn btn--primary" data-fill-copy>복사하기</button>
+          <h3 class="usage-step__heading">주제 발상</h3>
+          <div class="content-section__body">
+            <p>주제가 막막할 때는 AI에게 질문하고, 답변을 보고 다시 질문하면서 범위를 좁혀 가세요. 묻고 답하다 보면 생각지 못한 세부 주제를 찾을 수 있어요.</p>
+            <h4 class="content-section__body">1. 관심 분야로 주제 후보 받기</h4>
+            <p>관심 있는 분야와 과제 조건을 알려주고 쓸 만한 주제를 물어보세요.</p>
+            <h4 class="content-section__body">예시 프롬프트 · 주제 찾기</h4>
+            <div class="prompt-box prompt-box--fill">
+              <p class="prompt-box__text">
+                나는 {{학년}}이고 {{수업명}} 수업의 {{과제 종류}}를 써야 해. 
+관심 있는 분야는 {{관심 분야}}야.
+이 분야로 쓸 수 있는 구체적인 주제를 3~5개 제안하고, 각 주제가 왜 의미 있는지 한 줄씩 설명해 줘.
+내가 알려주지 않은 통계나 연구는 지어내지 말고 '확인 필요'라고 적어 줘.
+              </p>
+              <button type="button" class="btn btn--primary" data-fill-copy>복사하기</button>
+            </div>
           </div>
         </li>
-      </ol>
-    </section>
+      <section class="content-section content-section--steps" id="how-to">
+        <h2 class="content-section__heading">② 활용 방법</h2>
+        <ol class="section" role="list">
+          <li class="usage-step">
+            <h3 class="usage-step__heading">주제 발상</h3>
+            <div class="content-section__body">
+            <div class="prompt-box prompt-box--fill">
+              <p class="prompt-box__text">
+                나는 대학교 {{학년}}학년이고 {{과목}}을 듣고 있어. 사진의 문제({{문제_유형}})를 풀다가 막혔어. 답이나 전체 풀이는 아직
+                알려주지 말고, 첫 단계에서 어떤 걸 생각해야 하는지 힌트만 줘.
+              </p>
+              <button type="button" class="btn btn--primary" data-fill-copy>복사하기</button>
+            </div>
+          </li>
+        </ol>
+      </section>
 
-    <!-- <section class="study-section" id="situation">
-      <h2>활용 상황 설명</h2>
-    </section> -->
-
-    <!-- 2. 활용 방법: Step별 방법 + 예시 프롬프트(Box 연한 배경 + 복사하기 Button primary)
+      <!-- 2. 활용 방법: Step별 방법 + 예시 프롬프트(Box 연한 배경 + 복사하기 Button primary)
             + 주의사항 및 검증 방법 -->
-    <section class="study-section" id="how-to">
-      <h2>활용 방법</h2>
-    </section>
+      <section class="study-section" id="how-to">
+        <h2>활용 방법</h2>
+      </section>
 
-    <!-- 3. 추천 AI 도구: 추천 AI 카드(Box 기본 + 바로가기 Button small) -->
-    <section class="study-section" id="ai-tools">
-      <h2>추천 AI 도구</h2>
-    </section>
-  </main>
+      <!-- 3. 추천 AI 도구: 추천 AI 카드(Box 기본 + 바로가기 Button small) -->
+      <section class="study-section" id="ai-tools">
+        <h2>추천 AI 도구</h2>
+      </section>
+    </main>
 
-  <!-- 공통 컴포넌트: Footer -->
-  <footer id="footer"></footer>
+    <!-- 공통 컴포넌트: Footer -->
+    <footer id="footer"></footer>
 
-  <script type="module" src="/src/pages/study-detail.js"></script>
-</body>
+    <script type="module" src="/src/pages/study-detail.js"></script>
+  </body>
 </html>
