@@ -8,8 +8,6 @@ function updateLearnProgress() {
   const { done, total } = countDone();
   const percent = total > 0 ? Math.round((done / total) * 100) : 0;
 
-  const stepItems = document.querySelectorAll("#step-list .step-item");
-
   // 다음에 학습할 단계 = 아직 완료하지 않은 첫 번째 단계 (모두 완료했으면 null)
   let nextStep = null;
   for (let i = 1; i <= total; i++) {
