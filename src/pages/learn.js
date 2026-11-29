@@ -1,36 +1,21 @@
 // PAGE 3. AI 단계학습 — 목록
-// TODO: 단계 목록 + 상태 Tag + 내 진행률 표시
+// 단계 목록 + 상태 Tag + 내 진행률 표시
 import "../common.js";
 import { getProgress, countDone } from "../utils/progress.js";
 
-import { renderHeader } from "../components/header.js";
-import { renderFooter } from "../components/footer.js";
-
-renderHeader();
-renderFooter();
-
 function updateLearnProgress() {
   const progress = getProgress();
-  const {done, total} = countDone();
+  const { done, total } = countDone();
   const percent = total > 0 ? Math.round((done / total) * 100) : 0;
 
   const stepItems = document.querySelectorAll("#step-list .step-item");
 
-  // 아직 완료하지 않은 첫 번째 단계 찾기 (모두 완료 시 5단계)
-  let nextStep = 1;
+  // 다음에 학습할 단계 = 아직 완료하지 않은 첫 번째 단계 (모두 완료했으면 null)
+  let nextStep = null;
   for (let i = 1; i <= total; i++) {
-    if (progress[i] === "doing") {
+    if (progress[i] !== "done") {
       nextStep = i;
       break;
-    }
-    if (progress[nextStep] === "done") {
-        for (let i = 1; i <= total; i++) {
-            if (progress[i] !== "done") {
-                nextStep = i;
-                break;
-            }
-            if (i === total) nextStep = total;
-        }
     }
   }
 
@@ -41,7 +26,7 @@ function updateLearnProgress() {
   const actionBtn = document.getElementById("progress-btn");
 
   if (bar && fill && countText && actionBtn) {
-    bar.setAttribute('aria-valuenow', String(percent));
+    bar.setAttribute("aria-valuenow", String(percent));
     fill.style.width = `${percent}%`;
     countText.textContent = `${done} / ${total} 완료`;
 
@@ -58,14 +43,19 @@ function updateLearnProgress() {
   }
 
   // 좌측 Step 1~5 카드 상태 반영
-  stepItems.forEach((item) => {
+  document.querySelectorAll("#step-list .step-item").forEach((item) => {
     const stepNum = Number(item.dataset.step);
-    const status = progress[stepNum] || (stepNum === nextStep && done > 0 ? "doing" : "before");
     const tag = item.querySelector(".tag");
     const btn = item.querySelector(".btn");
 
+    // 상태 정하기: 완료 → done / (하나라도 완료했고) 다음 차례 → doing / 나머지 → before
+    let status = "before";
+    if (progress[stepNum] === "done") status = "done";
+    else if (done > 0 && stepNum === nextStep) status = "doing";
+
+    // 이전 상태 클래스 지우기
     item.classList.remove("step-item--done", "step-item--current");
-    tag.classList.remove("tag--done", "tag--doing", "tag--before", "tag--current");
+    tag.classList.remove("tag--done", "tag--doing", "tag--before");
     btn.classList.remove("btn--primary", "btn--outline");
 
     if (status === "done") {
@@ -90,3 +80,9 @@ function updateLearnProgress() {
 }
 
 updateLearnProgress();
+
+// 뒤로가기·앞으로가기로 돌아왔을 때 다시 그리기
+// (브라우저가 이전 화면을 저장해 뒀다가 그대로 보여주면(bfcache) 위 코드가 다시 실행되지 않음)
+window.addEventListener("pageshow", (event) => {
+  if (event.persisted) updateLearnProgress();
+});
