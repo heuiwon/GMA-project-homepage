@@ -43,7 +43,7 @@ const ethicsWarningButtonArea = document.querySelector("#ethics-warning-button")
 const ethicsWarningButton = createButton({
     label: "윤리 지침 다시보기",
     variant: "text",
-    href: "onboarding.html"
+    href: "/pages/onboarding.html"
     //onclick?
 });
 
