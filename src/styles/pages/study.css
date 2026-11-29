@@ -1,1 +1,16 @@
 /* PAGE 6 · 7. 학업에 활용하기 목록 · 상세 전용 스타일 */
+.page.study {
+  gap: 30px; /*블록들(페이지 제목, 카드 묶음, 윤리 안내) 사이의 간격*/
+  padding-top: 32px;
+  padding-bottom: 40px;
+}
+
+.study .study-cards .grid-3 {
+  align-items: stretch;
+}
+.study .feature-card {
+  min-height: 0;
+}
+.study .feature-card__icon {
+  height: 64px;
+}
