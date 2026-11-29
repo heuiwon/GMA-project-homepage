@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="/src/styles/components.css" />
     <link rel="stylesheet" href="/src/styles/pages/step.css" />
   </head>
-  <body>
+  <body class="step-detail">
     <!--Header (현재 메뉴: learn) -->
     <header id="header" data-active="learn"></header>
 
@@ -26,10 +26,48 @@
 
       <section class="content-section">
         <h2 class="content-section__heading">① AI 할루시네이션(Hallucination)이란?</h2>
-        <div class="content-section__body">
-          <p>AI가 사실과 다른 정보나 근거가 없는 내용을 그럴듯하게 생성하는 현상을 <strong>할루시네이션</strong>이라고 해요.</p>
-          <p>예를 들어 과제에 참고할 논문을 추천해 달라고 하면, 존재하지 않는 논문의 제목과 저자, 발행 연도까지 제시할 수 있어요.</p>
-          <p>과제에 인용하기 전에 논문이 실제로 존재하는지 확인해 보세요.</p>
+        <div class="content-section__body lesson-content">
+          <p>AI가 제공하는 답변은 언제나 정확할까요?</p>
+          <p>AI는 다양한 질문에 자연스럽고 그럴듯한 답변을 생성할 수 있지만, 사실과 다르거나 근거가 없는 정보를 마치 사실인 것처럼 제시하기도 해요.</p>
+          <p>이러한 현상을 <strong>AI 할루시네이션(AI Hallucination, 환각)</strong>이라고 해요.</p>
+          <p>할루시네이션은 일부 AI에서만 생기는 오류가 아니에요. 최신 AI 서비스에서도 줄어들었을 뿐 여전히 나타날 수 있어요.</p>
+          <p>문제는 잘못된 정보도 자연스럽고 그럴듯하게 표현된다는 점이에요. 그래서 사용자는 AI의 답변이 틀렸다는 사실을 쉽게 알아차리지 못할 수 있어요.</p>
+
+          <hr />
+          <h3>AI 할루시네이션의 대표적인 유형</h3>
+
+          <h4>① 사실과 다른 정보 생성</h4>
+          <p>실제와 다른 날짜, 숫자, 사건, 인물 정보 등을 사실처럼 제시하는 경우예요.</p>
+          <p><strong>상황</strong><br />마리 퀴리에 대해 질문했어요.</p>
+          <p><strong>AI의 답변</strong></p>
+          <blockquote>마리 퀴리는 1911년에 노벨 물리학상을 수상했어요.</blockquote>
+          <p><strong>실제</strong></p>
+          <blockquote>마리 퀴리는 1903년에 노벨 물리학상을, 1911년에 노벨 화학상을 수상했어요.</blockquote>
+          <p>'1911년'과 '노벨 물리학상'은 각각 사실이지만, 둘의 조합이 틀렸어요. 이렇게 <strong>맞는 정보와 틀린 정보가 섞여 있으면</strong> 더 알아채기 어려워요.</p>
+
+          <h4>② 존재하지 않는 정보 만들어내기</h4>
+          <p>실제로 존재하지 않는 논문, 책, 통계자료, 인터넷 주소 등을 만들어 제시하는 경우예요.</p>
+          <p><strong>상황</strong><br />대학생 A가 과제에 참고할 논문을 추천해 달라고 요청했어요.</p>
+          <p><strong>AI의 답변</strong></p>
+          <blockquote>김○○ (2022). 대학생의 생성형 AI 활용이 학업 성취에 미치는 영향. 『○○교육연구』, 15(2), 45–67.</blockquote>
+          <p><strong>실제</strong></p>
+          <blockquote>검색해 보니 해당 논문은 존재하지 않았어요.</blockquote>
+
+          <h4>③ 제공된 자료와 다른 내용 생성</h4>
+          <p>사용자가 제공한 문서나 데이터와 다르게 정보를 생성하는 경우예요.</p>
+          <p><strong>상황</strong><br />대학생 B가 실험 보고서를 쓰기 위해 연구 자료 요약을 요청했어요.</p>
+          <p><strong>원본 자료</strong></p>
+          <blockquote>본 연구에는 총 150명의 대학생이 참여했어요.</blockquote>
+          <p><strong>AI의 요약</strong></p>
+          <blockquote>본 연구에는 총 50명의 대학생이 참여했어요.</blockquote>
+          <p>자료를 직접 줬더라도 AI가 내용을 잘못 옮길 수 있어요. 요약 결과에 나온 숫자나 핵심 내용은 원본과 비교해 확인해야 해요.</p>
+
+          <hr />
+          <h3>핵심 정리</h3>
+          <p>AI는 사실과 다른 내용을 제시하거나, 존재하지 않는 정보를 만들어 내거나, 제공된 자료를 잘못 옮길 수 있어요.</p>
+          <p>자연스럽고 그럴듯한 답변이 반드시 정확한 답변은 아니에요.</p>
+          <p>따라서 AI가 제공한 정보를 무조건 믿기보다는, 중요한 내용은 신뢰할 수 있는 자료로 확인해야 해요.</p>
+          <p>그렇다면 AI는 왜 이런 잘못된 정보를 생성하는 걸까요?</p>
         </div>
       </section>
 
