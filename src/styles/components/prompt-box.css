@@ -26,6 +26,14 @@
   align-self: flex-end;
 }
 
+@media (max-width: 767px) {
+  .prompt-box {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+}
+
 /*
 빈칸을 채워서 복사하는 프롬프트 박스
 

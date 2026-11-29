@@ -50,59 +50,59 @@
           <h3 class="usage-step__heading">3. 첫 단계 힌트 받기</h3>
           <p class="content-section__body">힌트 하나를 요청하고, 다음 단계는 직접 시도해 보세요.</p>
           <h4 class="content-section__body">예시 프롬프트 · 힌트 받기</h4>
-          <div class="prompt-box">
-            <p class="prompt-box__text">나는 대학교 1학년이고 미적분학을 듣고 있어. 사진의 문제(정적분 치환적분)를 풀다가 막혔어.
+          <div class="prompt-box prompt-box--fill">
+            <p class="prompt-box__text">나는 대학교 {{학년}}학년이고 {{과목}}을 듣고 있어. 사진의 문제({{문제_유형}})를 풀다가 막혔어.
 답이나 전체 풀이는 아직 알려주지 말고, 첫 단계에서 어떤 걸 생각해야 하는지 힌트만 줘.
 내가 다음 단계를 써서 보내면 맞는지 확인해 줘.</p>
-            <button type="button" class="btn btn--primary" data-copy>복사하기</button>
+            <button type="button" class="btn btn--primary" data-fill-copy>복사하기</button>
           </div>
           <h4 class="content-section__body">예시 프롬프트 · 정답의 이유 찾기</h4>
-          <div class="prompt-box">
-            <p class="prompt-box__text">이 문제의 답이 ②라는 건 알아. 그런데 왜 ②인지 이해가 안 돼.
+          <div class="prompt-box prompt-box--fill">
+            <p class="prompt-box__text">이 문제의 정답은 {{정답}}. 그런데 왜 이 답이 맞는지 이해가 안 돼.
 답을 반복해서 말하지 말고, 질문을 하나씩 던지면서 내가 스스로 이유를 찾게 도와줘.</p>
-            <button type="button" class="btn btn--primary" data-copy>복사하기</button>
+            <button type="button" class="btn btn--primary" data-fill-copy>복사하기</button>
           </div>
           <h4 class="content-section__body">예시 프롬프트 · 헷갈리는 개념 이해하기</h4>
-          <div class="prompt-box">
-            <p class="prompt-box__text">선형대수에서 고유값과 고유벡터 개념이 헷갈려.
+          <div class="prompt-box prompt-box--fill">
+            <p class="prompt-box__text">{{과목}}에서 {{개념}} 개념이 헷갈려.
 처음엔 아주 쉬운 예시로 설명하고, 내가 이해했다고 하면 조금 더 어려운 예시로 넘어가 줘.
 각 단계가 끝날 때마다 내가 이해했는지 확인하는 질문을 하나씩 해 줘.</p>
-            <button type="button" class="btn btn--primary" data-copy>복사하기</button>
+            <button type="button" class="btn btn--primary" data-fill-copy>복사하기</button>
           </div>
         </li>
         <li class="usage-step">
           <h3 class="usage-step__heading">4. 내 풀이를 보내고 피드백 받기</h3>
           <p class="content-section__body">시도한 풀이를 그대로 보내고, 처음으로 틀린 부분과 그 이유를 물어보세요.</p>
           <h4 class="content-section__body">예시 프롬프트 · 오답 분석</h4>
-          <div class="prompt-box">
-            <p class="prompt-box__text">아래는 내가 푼 풀이야. 정답은 3인데 나는 5가 나왔어.
+          <div class="prompt-box prompt-box--fill">
+            <p class="prompt-box__text">아래는 내가 푼 풀이야. 정답은 {{정답}}인데 나는 {{내_답}}가 나왔어.
 내 풀이에서 처음으로 틀린 줄이 어디인지 찾아주고, 왜 틀렸는지 설명해 줘.
 고친 풀이 전체를 써 주지 말고, 틀린 부분만 짚어 줘.
 
 [내 풀이 붙여넣기]</p>
-            <button type="button" class="btn btn--primary" data-copy>복사하기</button>
+            <button type="button" class="btn btn--primary" data-fill-copy>복사하기</button>
           </div>
         </li>
         <li class="usage-step">
           <h3 class="usage-step__heading">5. 비슷한 문제로 다시 풀어 보기</h3>
           <p class="content-section__body">시험 범위로 퀴즈를 만들거나, 같은 개념이 쓰이는 새 문제를 받아 스스로 풀어 보세요.</p>
           <h4 class="content-section__body">예시 프롬프트 · 시험 대비 퀴즈</h4>
-          <div class="prompt-box">
-            <p class="prompt-box__text">다음 주 화요일에 확률과 통계 중간고사가 있어. 범위는 조건부확률과 베이즈 정리야.
+          <div class="prompt-box prompt-box--fill">
+            <p class="prompt-box__text">다음 주 {{요일}}에 {{과목}} 중간고사가 있어. 범위는 {{범위}}야.
 한 번에 한 문제씩 내 주고, 내가 답하면 채점한 다음 틀린 부분을 설명해 줘.
 쉬운 문제부터 시작해서 점점 어렵게 해 줘.</p>
-            <button type="button" class="btn btn--primary" data-copy>복사하기</button>
+            <button type="button" class="btn btn--primary" data-fill-copy>복사하기</button>
           </div>
           <h4 class="content-section__body">예시 프롬프트 · 유사 문제 연습</h4>
-          <div class="prompt-box">
-            <p class="prompt-box__text">방금 푼 문제와 같은 개념을 쓰는 비슷한 문제를 2개 만들어 줘. 정답은 아직 보여주지 마.
+          <div class="prompt-box prompt-box--fill">
+            <p class="prompt-box__text">방금 푼 문제와 같은 개념을 쓰는 비슷한 문제를 {{개수}}개 만들어 줘. 정답은 아직 보여주지 마.
 내가 풀어서 보내면 그때 채점해 줘.</p>
-            <button type="button" class="btn btn--primary" data-copy>복사하기</button>
+            <button type="button" class="btn btn--primary" data-fill-copy>복사하기</button>
           </div>
         </li>
         <li class="usage-step">
           <h3 class="usage-step__heading">6. 계산과 풀이 검증하기</h3>
-          <p class="content-section__body">AI가 자신 있게 설명해도 틀릴 수 있어요. 방정식의 해를 원래 식에 대입하거나, 부정적분 결과를 미분해 확인하세요. 계산은 그래프나 계산기로 다시 확인하고 풀이의 근거는 교재·강의자료와 대조하세요.</p>
+          <p class="content-section__body">AI가 자신 있게 설명해도 틀릴 수 있어요. 결과값을 검산해보세요. 계산은 그래프나 계산기로 다시 확인하고 풀이의 근거는 교재·강의자료와 대조하세요.</p>
           <h4 class="content-section__body">예시 프롬프트 · 계산 결과 검증</h4>
           <div class="prompt-box">
             <p class="prompt-box__text">방금 풀이의 최종 계산을 코드(데이터 분석 도구)로 다시 계산해서 결과가 같은지 확인해 줘.</p>

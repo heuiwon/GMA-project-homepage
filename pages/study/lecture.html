@@ -37,14 +37,14 @@
         <li class="usage-step"><h3 class="usage-step__heading">2. 자신의 학습 수준과 목표를 프롬프트에 포함합니다.</h3></li>
         <li class="usage-step"><h3 class="usage-step__heading">3. 이해되지 않는 개념을 단계별로 설명해 달라고 요청합니다.</h3>
           <p class="content-section__body"><strong>[5-1] 강의 이해 프롬프트</strong></p>
-          <div class="prompt-box">
+          <div class="prompt-box prompt-box--fill">
             <p class="prompt-box__text">너는 대학생을 가르치는 전문 튜터야.
 첨부한 강의자료를 바탕으로 내용을 설명해 줘.
 
 [학습 정보]
-- 학습 수준: 대학교 2학년
-- 과목: 컴퓨터구조
-- 학습 목표: CPU 데이터패스 이해
+- 학습 수준: 대학교 {{학년}}학년
+- 과목: {{과목}}
+- 학습 목표: {{학습 목표}}
 
 [요청사항]
 1. 강의자료의 순서대로 설명해 줘.
@@ -52,26 +52,26 @@
 3. 중요한 용어는 영어와 한국어를 함께 표시해 줘.
 4. 강의자료에 없는 내용은 별도로 구분해 줘.
 5. 마지막에 핵심 개념을 정리해 줘.</p>
-            <button type="button" class="btn btn--primary" style="align-self: flex-end" data-copy>복사하기</button>
+            <button type="button" class="btn btn--primary" style="align-self: flex-end" data-fill-copy>복사하기</button>
           </div>
         </li>
         <li class="usage-step"><h3 class="usage-step__heading">4. 학습한 범위에서 복습 퀴즈를 출제해 달라고 요청합니다.</h3>
           <p class="content-section__body"><strong>[5-2] 퀴즈 생성 프롬프트</strong></p>
-          <div class="prompt-box">
+          <div class="prompt-box prompt-box--fill">
             <p class="prompt-box__text">첨부한 강의자료를 기반으로 복습 퀴즈를 만들어 줘.
 
 [조건]
-- 난이도: 대학교 2학년
-- 문제 수: 10문제
-- 유형: 객관식 5문제, 단답형 5문제
-- 출제 범위: 강의자료 10~25페이지
+- 난이도: 대학교 {{학년}}학년
+- 문제 수: {{전체 문항 수}}문제
+- 유형: 객관식 {{객관식 수}}문제, 단답형 {{단답형 수}}문제
+- 출제 범위: 강의자료 {{시작_페이지}}~{{끝_페이지}}
 
 [진행 방식]
 1. 문제를 한 개씩 출제해 줘.
 2. 내가 답변하기 전까지 정답을 공개하지 마.
 3. 답변 후 정답과 해설을 제공해 줘.
 4. 틀린 문제와 관련된 개념을 다시 설명해 줘.</p>
-            <button type="button" class="btn btn--primary" style="align-self: flex-end" data-copy>복사하기</button>
+            <button type="button" class="btn btn--primary" style="align-self: flex-end" data-fill-copy>복사하기</button>
           </div>
         </li>
         <li class="usage-step"><h3 class="usage-step__heading">5. 틀린 문제를 분석하고 관련 개념을 다시 공부합니다.</h3></li>
