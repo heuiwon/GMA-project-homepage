@@ -129,30 +129,24 @@
   font-size: var(--fs-19);
 }
 
-.lesson-content h4 {
-  margin: 16px 0 8px;
-  color: var(--color-heading);
-  font-weight: 700;
-}
-
-.lesson-content blockquote {
+.step3-lesson blockquote {
   margin: 8px 0 16px;
   padding: 10px 16px;
   border-inline-start: 3px solid var(--color-border);
   background: var(--color-bg-sub);
 }
 
-.lesson-list--ordered,
-.lesson-list--bulleted {
+.step3-principles,
+.step3-summary {
   margin-block: 8px;
   padding-inline-start: 1.5em;
 }
 
-.lesson-list--ordered {
+.step3-principles {
   list-style: decimal;
 }
 
-.lesson-list--bulleted {
+.step3-summary {
   list-style: disc;
 }
 
@@ -164,10 +158,8 @@
   border-top: 1px solid var(--color-border);
 }
 
-.lesson-content .prompt-box {
+.step3-lesson .prompt-box {
   margin: 8px 0 16px;
-  min-height: 0;
-  padding-inline-end: clamp(20px, 3.5vw, 50px);
   overflow-wrap: anywhere;
 }
 
@@ -196,15 +188,15 @@
   overflow-wrap: anywhere;
 }
 
-.lesson-comparison th,
-.lesson-comparison td {
+.step3-comparison th,
+.step3-comparison td {
   padding: 8px clamp(8px, 2vw, 16px);
   border: 1px solid var(--color-border);
   text-align: start;
   vertical-align: top;
 }
 
-.lesson-comparison th {
+.step3-comparison th {
   color: var(--color-heading);
   background: var(--color-bg-sub);
 }
