@@ -111,6 +111,8 @@
   min-height: 34px;
 }
 
+.step1-lesson h3,
+.step2-lesson h3,
 .step3-lesson h3 {
   margin: 24px 0 8px;
   color: var(--color-heading);
@@ -138,6 +140,8 @@
   list-style: disc;
 }
 
+.step1-lesson hr,
+.step2-lesson hr,
 .step3-lesson hr {
   margin: 24px 0;
   border: 0;
