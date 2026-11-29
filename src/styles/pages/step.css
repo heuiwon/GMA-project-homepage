@@ -1,3 +1,13 @@
+#header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 3;
+}
+
+#main section > h2[id] {
+  scroll-margin-block-start: calc(var(--step-header-height, var(--header-height)) + 12px);
+}
+
 .page-actions {
   display: flex;
   justify-content: flex-end;
@@ -53,45 +63,45 @@
 }
 
 /* 기본 = 모바일·태블릿: 제목 아래 일반 상자로 (본문을 가리지 않게) */
-.step3-toc {
+.step-toc {
   padding: 8px 12px;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-8);
   background: var(--color-bg);
 }
 
-#step3-toc-title {
+.step-toc__title {
   color: var(--color-heading);
   font-weight: 700;
 }
 
-.step3-toc .toc-list {
+.step-toc .toc-list {
   display: grid;
   gap: 4px;
   margin-top: 8px;
 }
 
-.step3-toc .toc-link {
+.step-toc .toc-link {
   display: block;
   padding: 4px 8px;
   border-radius: var(--radius-8);
 }
 
-.step3-toc .toc-link:hover,
-.step3-toc .toc-link:focus-visible,
-.step3-toc .is-active-link {
+.step-toc .toc-link:hover,
+.step-toc .toc-link:focus-visible,
+.step-toc .is-active-link {
   background: var(--color-primary);
   color: #fff;
 }
 
 @media (min-width: 960px) {
-  .step3 .page {
+  .page:has(> .step-toc) {
     width: calc(100% - 256px);
     margin-inline-end: 256px;
   }
 
   /* 960px 이상: 오른쪽 빈 칸에 고정 (기존 값 그대로) */
-  .step3-toc {
+  .step-toc {
     position: fixed;
     z-index: 2;
     inset-block-start: calc(var(--header-height) + 12px);
