@@ -6,7 +6,7 @@ const __dirname = fileURLToPath(new URL(".", import.meta.url));
 
 // 멀티 페이지: 새 HTML 페이지를 만들면 여기에도 추가해야 빌드됨
 export default defineConfig({
-  server: { open: "/onboarding.html" },
+  server: { open: "/pages/onboarding.html" },
   build: {
     rollupOptions: {
       input: {
