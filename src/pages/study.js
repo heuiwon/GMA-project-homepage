@@ -42,10 +42,20 @@ const ethicsWarningButtonArea = document.querySelector(
   "#ethics-warning-button",
 );
 
+const ethicsDialog = document.querySelector(
+  "#ethics-dialog"
+);
+
+const ethicsCloseButton = document.querySelector(
+  "#ethics-close"
+);
+
 const ethicsWarningButton = createButton({
   label: "윤리 지침 다시보기",
   variant: "text",
-  //onclick?
+  onClick: () => ethicsDialog.showModal()
 });
 
 ethicsWarningButtonArea.appendChild(ethicsWarningButton);
+
+ethicsCloseButton.addEventListener("click", () => ethicsDialog.close());
