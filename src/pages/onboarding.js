@@ -70,7 +70,7 @@ function createCard(step, index) {
   const top = createElement("div", "onboarding-card__top");
   top.append(createElement("span", "onboarding-card__count", `사용방법 ${index + 1} / ${total}`));
   if (!isLast) {
-    const skip = createButton({ label: "건너뛰기", variant: "text", href: HOME_URL, onClick: markDone });
+        const skip = createButton({ label: "건너뛰기", variant: "text", onClick: () => showStep(total - 1, true) });
     skip.classList.add("btn--lg");
     top.append(skip);
   }
