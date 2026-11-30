@@ -241,19 +241,11 @@
   border-top: 1px solid var(--color-border);
 }
 
-/* 기본 = 모바일: 프롬프트 글과 복사 버튼을 세로로 */
 .step-detail .content-section__body .prompt-box {
   margin: 8px 0 16px;
   min-height: 0;
   padding-inline-end: clamp(20px, 3.5vw, 50px);
   overflow-wrap: anywhere;
-  flex-direction: column;
-  align-items: stretch;
-  gap: 12px;
-}
-
-.step-detail .content-section__body .prompt-box .btn {
-  align-self: flex-end;
 }
 
 .step-detail__comparison {
@@ -275,13 +267,4 @@
 .step-detail__comparison th {
   color: var(--color-heading);
   background: var(--color-bg-sub);
-}
-
-/* 601px 이상: 원래 값 (헤더·푸터는 공통 header.css, footer.css가 처리) */
-@media (min-width: 601px) {
-  .step-detail .content-section__body .prompt-box {
-    flex-direction: row;
-    align-items: center;
-    gap: 24px;
-  }
 }
