@@ -85,7 +85,7 @@ function setupBox(box){
 
         try{
             await navigator.clipboard.writeText(text);
-            button.textContent = '복사됨✅';
+            button.textContent = '복사됨!';
         }catch(error){
             button.textContent = '복사 실패';
         }
