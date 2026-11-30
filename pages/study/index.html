@@ -28,7 +28,7 @@
       <div class="grid-3">
         <div class="feature-card">
           <div class="feature-card__icon">
-            <img src="/images/icons/note-pencil.png" alt ="note-pencil" width = "48" height = "48">
+            <img src="/images/icons/note-pencil.svg" alt ="note-pencil" width = "48" height = "48">
           </div>
           <h2 class="feature-card__title">학술적 글쓰기</h2>
           <p class="feature-card__desc">글쓰기 과정에서 AI를 보조도구로 사용하기</p>
@@ -37,7 +37,7 @@
 
         <div class="feature-card">
           <div class="feature-card__icon">
-            <img src="/images/icons/math.png" alt ="math" width = "56" height = "56">
+            <img src="/images/icons/math.svg" alt ="math" width = "56" height = "56">
           </div>
           <h2 class="feature-card__title">수학 문제 풀이</h2>
           <p class="feature-card__desc">어려운 수학 문제를 AI와 함께 분석하기</p>
@@ -46,7 +46,7 @@
 
         <div class="feature-card">
           <div class="feature-card__icon">
-            <img src="/images/icons/quiz.png" alt ="lecture" width = "56" height = "56">
+            <img src="/images/icons/quiz.svg" alt ="lecture" width = "56" height = "56">
           </div>
           <h2 class="feature-card__title">강의 분석 및 퀴즈 생성</h2>
           <p class="feature-card__desc">강의를 이해하고 퀴즈 생성하기</p>
@@ -66,6 +66,19 @@
         <div id="ethics-warning-button"></div>
       </div>
     </section>
+
+    <!--윤리지침 다시보기 팝업(이것은 팝업으로 열어야 보임)-->
+    <dialog id ="ethics-dialog" class="ethics-dialog">
+      <h2 class="ethics-dialog__title">🤖 AI, 책임 있게 함께 사용해요</h2>
+      <div class="ethics-dialog__rules">
+        <p><strong>표절 예방</strong> | 생성된 결과물은 그대로 제출하지 말고, 반드시 직접 검증 과정을 거쳐 활용하세요.</p>
+      <p><strong>개인정보 보호</strong> | 개인정보 및 미공개 학술 데이터 등 민감한 정보는 AI에 입력하지 않도록 주의하세요.</p>
+      <p><strong>AI 사용 사실 공개</strong> | 필요시 AI를 활용했음을 반드시 명시해야 합니다.</p>
+      <p><strong>설정 확인</strong> | 사용 중인 AI 도구의 개인정보 보호 및 데이터 활용 설정을 검토하세요.</p>
+      </div>
+      
+      <button type="button" id="ethics-close" class="btn btn--primary ethics-dialog__close">닫기</button>
+    </dialog>
 
   </main>
 
