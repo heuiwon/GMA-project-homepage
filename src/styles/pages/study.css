@@ -14,3 +14,9 @@
 .study .feature-card__icon {
   height: 64px;
 }
+
+.usage-step hr {
+  margin: 24px 0;
+  border: 0;
+  border-top: 1px solid var(--color-border);
+}
