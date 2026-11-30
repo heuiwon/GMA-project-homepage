@@ -67,6 +67,19 @@
       </div>
     </section>
 
+    <!--윤리지침 다시보기 팝업(이것은 팝업으로 열어야 보임)-->
+    <dialog id ="ethics-dialog" class="ethics-dialog">
+      <h2 class="ethics-dialog__title">🤖 AI, 책임 있게 함께 사용해요</h2>
+      <div class="ethics-dialog__rules">
+        <p><strong>표절 예방</strong> | 생성된 결과물은 그대로 제출하지 말고, 반드시 직접 검증 과정을 거쳐 활용하세요.</p>
+      <p><strong>개인정보 보호</strong> | 개인정보 및 미공개 학술 데이터 등 민감한 정보는 AI에 입력하지 않도록 주의하세요.</p>
+      <p><strong>AI 사용 사실 공개</strong> | 필요시 AI를 활용했음을 반드시 명시해야 합니다.</p>
+      <p><strong>설정 확인</strong> | 사용 중인 AI 도구의 개인정보 보호 및 데이터 활용 설정을 검토하세요.</p>
+      </div>
+      
+      <button type="button" id="ethics-close" class="btn btn--primary ethics-dialog__close">닫기</button>
+    </dialog>
+
   </main>
 
   <!-- 공통 컴포넌트: Footer -->
