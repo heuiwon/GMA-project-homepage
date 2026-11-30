@@ -58,3 +58,26 @@
 .ethics-dialog__close {
   align-self: flex-end;
 }
+.prompt-references {
+  color: var(--color-body);
+  font-size: var(--fs-14);
+  line-height: 1.6;
+  text-align: center;
+}
+
+.prompt-references ul {
+  margin-top: 6px;
+}
+
+.prompt-references li {
+  display: inline;
+}
+
+.prompt-references li + li::before {
+  content: "|" / "";
+  margin-inline: 0.5em;
+}
+
+.prompt-references a {
+  text-decoration: underline;
+}
