@@ -1,83 +1,83 @@
 /* PAGE 6 · 7. 학업에 활용하기 목록 · 상세 전용 스타일 */
-
-.study-detail {
-  width: min(calc(100% - 32px), 1120px);
-  margin: 40px auto 64px;
+.page.study {
+  gap: 30px; /*블록들(페이지 제목, 카드 묶음, 윤리 안내) 사이의 간격*/
+  padding-top: 32px;
+  padding-bottom: 40px;
 }
 
-.study-detail .breadcrumb {
-  margin-bottom: 20px;
-  color: var(--color-body);
+.study .study-cards .grid-3 {
+  align-items: stretch;
+}
+.study .feature-card {
+  min-height: 0;
+}
+.study .feature-card__icon {
+  height: 64px;
 }
 
-.study-detail .breadcrumb a,
-.study-help-link {
-  text-decoration: underline;
+.usage-step hr {
+  margin: 24px 0;
+  border: 0;
+  border-top: 1px solid var(--color-border);
 }
 
-.study-detail .study-section {
-  display: grid;
-  gap: 16px;
-  margin-top: 24px;
+/* 윤리 지침 다시보기 팝업 */
+.ethics-dialog {
+  border: none;
+  border-radius: 16px;
+  padding: 32px;
+  max-width: 800px;
+  width: calc(100% - 32px);
 }
 
-.study-steps {
-  display: grid;
-  gap: 20px;
-  list-style: decimal;
-  padding-inline-start: 1.5em;
+.ethics-dialog::backdrop {
+  background: rgb(0 0 0 / 0.5); /* 뒷배경 어둡게 */
 }
 
-.study-steps li::marker {
-  font-weight: 700;
-}
-
-.study-steps .prompt-box {
-  margin-top: 8px;
-}
-
-.study-steps .prompt-box button,
-.study-tool .btn {
-  flex-shrink: 0;
-}
-
-.study-tools {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
-  gap: 12px;
-}
-
-.study-tool {
+.ethics-dialog[open] {
   display: flex;
-  align-items: center;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.ethics-dialog__title {
+  font-size: var(--fs-24);
+}
+
+.ethics-dialog__rules {
+  display: flex;
+  flex-direction: column;
   gap: 12px;
-  padding: 16px;
+  font-size: var(--fs-15);
+  line-height: 26px;
+  padding: 24px;
+  background: var(--color-bg-sub);
+  border-radius: var(--radius-8);
 }
 
-.study-tool img {
-  flex: none;
-  object-fit: contain;
+.ethics-dialog__close {
+  align-self: flex-end;
+}
+.prompt-references {
+  color: var(--color-body);
+  font-size: var(--fs-14);
+  line-height: 1.6;
+  text-align: center;
 }
 
-.study-tool h3 {
-  font-size: 1rem;
+.prompt-references ul {
+  margin-top: 6px;
 }
 
-.study-tool .btn {
-  margin-inline-start: auto;
-  white-space: nowrap;
+.prompt-references li {
+  display: inline;
 }
 
-@media (max-width: 600px) {
-  .study-steps .prompt-box {
-    flex-wrap: wrap;
-  }
+.prompt-references li + li::before {
+  content: "|" / "";
+  margin-inline: 0.5em;
+}
 
-  .study-steps .prompt-box__text {
-    flex-basis: 100%;
-  }
-
-  .study-steps .prompt-box button {
-    margin-inline-start: auto;
-  }
+.prompt-references a {
+  text-decoration: underline;
 }

@@ -20,3 +20,53 @@
   color: var(--color-body);
   white-space: pre-wrap; /* 줄바꿈을 그대로 보여줌 */
 }
+
+.prompt-box > button[data-copy],
+.prompt-box > button[data-fill-copy] {
+  align-self: flex-end;
+}
+
+@media (max-width: 767px) {
+  .prompt-box {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+}
+
+/*
+빈칸을 채워서 복사하는 프롬프트 박스
+
+박스에 prompt-box--fill 을 붙이면, 문장 속 {{이름}} 이
+입력칸(.prompt-box__input)으로 바뀜
+*/
+
+.prompt-box__input{
+  field-sizing: content;
+  min-width: 4em;
+
+  margin: 0 4px;
+  padding: 0 8px;
+  box-sizing: border-box;
+  height: 1.6em;
+
+  line-height: 1.6em;
+  vertical-align: middle;
+
+  font: inherit;
+  color: var(--color-heading);
+
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-bottom: 2px solid var(--color-primary);
+  border-radius: var(--radius-8);
+}
+
+.prompt-box__input::placeholder {
+  color: #9aa3b2; /* 본문보다 연한 회색 */
+}
+
+.prompt-box__input:focus {
+  outline: 2px solid var(--color-primary-active);
+  outline-offset: 1px; /* 테두리와 칸 사이 간격 */
+}

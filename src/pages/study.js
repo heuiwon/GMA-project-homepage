@@ -11,9 +11,9 @@ renderFooter();
 const writingButtonArea = document.querySelector("#writing-button");
 
 const writingButton = createButton({
-    label: "바로가기",
-    variant: "outline",
-    href: "writing.html"
+  label: "바로가기",
+  variant: "outline",
+  href: "writing.html",
 });
 
 writingButtonArea.appendChild(writingButton);
@@ -21,9 +21,9 @@ writingButtonArea.appendChild(writingButton);
 const mathButtonArea = document.querySelector("#math-button");
 
 const mathButton = createButton({
-    label: "바로가기",
-    variant: "outline",
-    href: "math.html"
+  label: "바로가기",
+  variant: "outline",
+  href: "math.html",
 });
 
 mathButtonArea.appendChild(mathButton);
@@ -31,20 +31,31 @@ mathButtonArea.appendChild(mathButton);
 const lectureButtonArea = document.querySelector("#lecture-button");
 
 const lectureButton = createButton({
-    label: "바로가기",
-    variant: "outline",
-    href: "lecture.html"
+  label: "바로가기",
+  variant: "outline",
+  href: "lecture.html",
 });
 
 lectureButtonArea.appendChild(lectureButton);
 
-const ethicsWarningButtonArea = document.querySelector("#ethics-warning-button");
+const ethicsWarningButtonArea = document.querySelector(
+  "#ethics-warning-button",
+);
+
+const ethicsDialog = document.querySelector(
+  "#ethics-dialog"
+);
+
+const ethicsCloseButton = document.querySelector(
+  "#ethics-close"
+);
 
 const ethicsWarningButton = createButton({
-    label: "윤리 지침 다시보기",
-    variant: "text",
-    href: "onboarding.html"
-    //onclick?
+  label: "윤리 지침 다시보기",
+  variant: "text",
+  onClick: () => ethicsDialog.showModal()
 });
 
 ethicsWarningButtonArea.appendChild(ethicsWarningButton);
+
+ethicsCloseButton.addEventListener("click", () => ethicsDialog.close());

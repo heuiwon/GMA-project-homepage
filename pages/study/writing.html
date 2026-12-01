@@ -1,43 +1,266 @@
 <!doctype html>
 <html lang="ko">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>글쓰기 | AIMaster</title>
-  <link rel="stylesheet" href="/src/styles/reset.css" />
-  <link rel="stylesheet" href="/src/styles/variables.css" />
-  <link rel="stylesheet" href="/src/styles/components.css" />
-  <link rel="stylesheet" href="/src/styles/pages/study.css" />
-</head>
-<body>
-  <!-- 공통 컴포넌트: Header (현재 메뉴: study) -->
-  <header id="header" data-active="study"></header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>글쓰기 | AIMaster</title>
+    <link rel="stylesheet" href="/src/styles/reset.css" />
+    <link rel="stylesheet" href="/src/styles/variables.css" />
+    <link rel="stylesheet" href="/src/styles/components.css" />
+    <link rel="stylesheet" href="/src/styles/pages/study.css" />
+  </head>
+  <body>
+    <!-- 공통 컴포넌트: Header (현재 메뉴: study) -->
+    <header id="header" data-active="study"></header>
 
-  <main id="main">
-    <!-- PAGE 7. 학업에 활용하기 — 상세: 글쓰기 (대학 글쓰기·논문) -->
-    <nav class="breadcrumb">학업에 활용하기 &gt; 글쓰기</nav>
-    <h1>글쓰기</h1>
+    <main class="page page--detail" id="main">
+      <!-- PAGE 7. 학업에 활용하기 — 상세: 학술적 글쓰기 (대학 글쓰기·논문) -->
+      <div class="page-title">
+        <nav class="page-title__path" aria-label="현재 위치"><a href="./index.html">학업에 활용하기</a> &gt; 학술적 글쓰기</nav>
+        <h1 class="page-title__heading">학술적 글쓰기</h1>
+        <p class="page-title__desc">AI와 함께 주제를 떠올리고, 자료를 정리하고, 글을 써보세요</p>
+      </div>
 
-    <!-- 1. 활용 상황 설명 (Box 기본) -->
-    <section class="study-section" id="situation">
-      <h2>활용 상황 설명</h2>
-    </section>
+      <!-- 1. 활용 상황 설명 (Box 기본) -->
+      <section class="content-section" id="situation">
+        <h2 class="content-section__heading">① 활용 상황 설명</h2>
+        <div class="content-section__body">
+          <p>
+            레포트 주제가 떠오르지 않을 때, 영어 논문을 빨리 이해해야 할 때, 글의 첫 문장을 어떻게 시작할지 막막할 때 AI를 활용할 수 있어요.
+            흩어진 아이디어를 정리하거나, 다 쓴 글의 어색한 표현을 다듬을 때도 도움을 받아 보세요.
+          </p>
+          <p>⚠️AI가 준 결과는 완성본이 아니라 초안이에요. 생각하고 판단하고 최종 문장을 쓰는 건 직접 하세요.</p>
+          <p>⚠️강의계획서나 교수님 공지에서 AI 사용 범위를 먼저 확인하세요.</p>
+        </div>
+      </section>
 
-    <!-- 2. 활용 방법: Step별 방법 + 예시 프롬프트(Box 연한 배경 + 복사하기 Button primary)
+      <!-- 2. 활용 방법: Step별 방법 + 예시 프롬프트(Box 연한 배경 + 복사하기 Button primary)
             + 주의사항 및 검증 방법 -->
-    <section class="study-section" id="how-to">
-      <h2>활용 방법</h2>
+
+      <section class="content-section content-section--steps" id="how-to">
+      <h2 class="content-section__heading">② 활용 방법</h2>
+      <ol class="section" role="list">
+        <li class="usage-step">
+          <h3 class="usage-step__heading">1. 주제 발상💡</h3>
+          <div class="content-section__body">
+            <p>주제가 막막할 때는 AI에게 질문하고, 답변을 보고 다시 질문하면서 범위를 좁혀 가세요. 묻고 답하다 보면 생각지 못한 세부 주제를 찾을 수 있어요.</p>
+            <h4>예시 프롬프트 · 주제 찾기</h4>
+            <div class="prompt-box prompt-box--fill">
+              <p class="prompt-box__text">
+                나는 {{학년}}학년이고 {{수업명}} 수업의 {{과제 종류}}를 써야 해. 관심 있는 분야는 {{관심 분야}}야.
+
+이 분야로 쓸 수 있는 구체적인 주제를 3~5개 제안하고, 각 주제가 왜 의미 있는지 한 줄씩 설명해 줘.
+너무 넓거나 이미 많이 다뤄진 질문은 이유와 함께 표시해 줘.
+내가 알려주지 않은 통계나 연구는 지어내지 말고 '확인 필요'라고 적어 줘.
+              </p>
+              <button type="button" class="btn btn--primary" data-fill-copy>복사하기</button>
+            </div>
+            <h4>+ 다시 질문하며 범위 좁히기</h4>
+            <p>마음에 드는 주제를 골라 분량에 맞게 더 좁혀 달라고 하세요. 주제가 정해지면 실제로 자료가 충분한지 직접 찾아보고 결정하세요.</p>
+          </div>
+          <hr />
+        </li>
+
+        <li class="usage-step">
+          <h3 class="usage-step__heading">2. 자료 및 근거 찾기📄</h3>
+          <div class="content-section__body">
+            <p>AI는 검색 키워드를 정리하거나 어려운 논문을 이해하는 데 도움을 줄 수 있어요.
+            다만 AI는 없는 자료를 그럴듯하게 만들어 내기도 해요. 자료는 직접 찾고, AI가 알려준 내용은 원래 자료에서 꼭 확인하세요.</p>
+            <h4>예시 프롬프트 · 자료 검색 키워드 정리</h4>
+            <div class="prompt-box prompt-box--fill">
+              <p class="prompt-box__text">
+내 레포트 주제는 은 '{{주제}}'이야
+검색에 쓸 키워드를 핵심 개념별로 묶어 표로 정리해줘.
+열: 개념 | 영어 키워드 | 한국어 키워드 | 동의어·유사어 | 약어 | 상위어/하위어 | 비고.
+① 개념을 3~4개로 나누고(예: 대상 / 중재 / 결과) ② 개념 안의 용어는 검색 누락을 줄이도록 최대한 확장 ③ 검색 노이즈를 키울 애매한 용어는 '제외 후보'로 따로 표시하고 이유를 적어줘.
+색인어(MeSH·Emtree 등)는 정확하지 않을 수 있으니 'DB에서 확인 필요'로 표시하고, 임의로 존재하지 않는 색인어를 만들지 말아줘.
+              </p>
+              <button type="button" class="btn btn--primary" data-fill-copy>복사하기</button>
+            </div>
+            <h4>예시 프롬프트 · 논문 요약하기</h4>
+            <div class="prompt-box">
+              <p class="prompt-box__text">
+아래 영어 논문을 '30초 브리핑'으로 한국어 요약해 줘.
+① 한 문장 핵심 ② 왜 중요한가 ③ 무엇을 어떻게 했나 ④ 결과 한 줄 ⑤ 내가 주의할 한계 한 줄.
+쉬운 한국어로, 과장 없이 써 줘.
+
+(초록 또는 본문 붙여넣기)
+              </p>
+              <button type="button" class="btn btn--primary" data-copy>복사하기</button>
+            </div>
+         </div>
+         <hr />
+       </li>
+
+       <li class="usage-step">
+          <h3 class="usage-step__heading">3. 글 작성하기✍🏻</h3>
+          <div class="content-section__body">
+            <p>글은 내가 중심이 되어 쓰고, AI는 도와주는 역할로만 쓰세요. 아래 단계대로 요청하면 원하는 도움을 받기 쉬워요.</p>
+            
+            <h4>1단계. 계획 알리기</h4>
+            <p>어떤 글을, 누구를 위해, 왜 쓰는지 먼저 알려주세요. 분량이나 꼭 지킬 조건도 함께 적으세요.</p>
+            
+            <h4>2단계. 원본 자료 제공하기</h4>
+            <p>내가 정리한 메모, 자료 요약, 초안을 함께 주세요. 자료가 있어야 AI가 엉뚱한 내용을 덜 만들어요.</p>
+            
+            <h4>3단계. 형식 지정하기</h4>
+            <p>개요, 표, 문단 등 원하는 형식을 정해 주세요. 긴 글은 바로 쓰게 하지 말고 개요부터 요청하세요.</p>
+
+            <h4>예시 프롬프트 · 개요 짜기 (1~3단계를 한 번에)</h4>
+            <div class="prompt-box prompt-box--fill">
+              <p class="prompt-box__text">
+'{{주제}}'로 {{과제 종류}}를 쓰려고 해.
+분량은 {{분량}}이고, 읽는 사람은 {{읽는 사람}}이야.
+아래 내 메모와 자료 요약을 바탕으로 개요를 짜 줘.
+서론, 본론(소제목 3개), 결론으로 나누고, 각 부분에 들어갈 핵심 내용을 한 줄씩 적어 줘.
+근거가 부족한 부분은 '자료 필요'라고 표시해 줘.
+
+(내 메모와 자료 요약 붙여넣기)
+              </p>
+              <button type="button" class="btn btn--primary" data-fill-copy>복사하기</button>
+            </div>
+
+            <div class="content-section__body">
+              <h4>4단계. 직접 쓴 초안에 구체적으로 피드백 받기</h4>
+              <p>개요를 바탕으로 초안은 직접 쓰세요. 그다음 피드백을 요청할 때는 "서론 첫 문단을 더 흥미롭게 시작하고 싶어"처럼 구체적으로 말하세요.</p>
+              <p>처음부터 다시 쓰게 하기보다 조금씩 여러 번 고치는 게 좋아요. </p>
+              <p>또한 반대관점이나 다른 사람의 관점으로라는 역할을 부여해 구체적인 피드백을 확인해보세요</p>
+              
+              <h4>예시 프롬프트 · 단락별로 점검받기</h4>
+              <div class="prompt-box">
+                <p class="prompt-box__text">
+나는 에세이를 쓰는 중이야. 내가 단락 하나를 작성할 때마다, (1) 명확성, (2) 근거의 타당성, (3) 논리성을 기준으로 분석해 줘.
+
+(단락붙여넣기)
+                </p>
+                <button type="button" class="btn btn--primary" data-copy>복사하기</button>
+              </div>
+            
+              <h4>예시 프롬프트 · 반론으로 주장강화하기</h4>
+              <div class="prompt-box prompt-box--fill">
+                <p class="prompt-box__text">
+나는 '{{주제}}'로 {{과제 종류}}를 쓰고 있어. 내 글을 더 탄탄하게 다듬는 중이야.
+너의 역할은 내 입장을 강화할 수 있도록 내 주장의 약점을 두고 토론하는 거야.
+- 반대 관점을 취하거나, 내 이론적 근거에 이의를 제기하거나, 결과가 다른 사례를 드는 질문 10개를 차례로 해 줘.
+- 내가 놓쳤을 수 있는 윤리적·방법적 문제를 짚어 줘.
+- 마지막에 내 주장의 강점과 약점을 요약하고, 주장을 개선할 방법을 기여도, 조사에 드는 시간, 지금 입장과의 거리 순으로 정리해 줘.
+                </p>
+                <button type="button" class="btn btn--primary" data-fill-copy>복사하기</button>
+              </div>
+            
+              <h4>예시 프롬프트 · 교수님관점으로 피드백 받기</h4>
+              <div class="prompt-box prompt-box--fill">
+                <p class="prompt-box__text">
+너는 {{전공}} 분야 전문가이고, 내 글이 더 좋아지도록 피드백을 주는 게 목표야.
+먼저 내 글이 무엇인지 물어봐 줘. 내 대답을 기다려 줘.
+그다음 내 글의 목표(무엇을 이루려는지)를 물어봐 줘. 내 대답을 기다려 줘.
+그다음 내 글의 수준(초안인지 완성본인지, 난이도가 입문·중급·고급 중 어디인지)을 물어봐 줘. 내 대답을 기다려 줘.
+그다음 채점 기준을 물어봐 줘. 내 대답을 기다려 줘.
+그다음 내 글을 보여 달라고 해 줘. 내 대답을 기다려 줘.
+마지막으로 내 글의 목표, 수준, 채점 기준에 맞춰 피드백을 줘. 피드백은 구체적이고, 솔직하고, 균형 잡혀야 해. 잘한 점과 개선할 점을 알려 주고, 내가 잘 가고 있는지 아니면 다르게 해야 하는지 알려 줘.
+                </p>
+               <button type="button" class="btn btn--primary" data-fill-copy>복사하기</button>
+             </div>
+            </div>
+          <hr />
+        </li>
+
+        <li class="usage-step">
+          <h3 class="usage-step__heading">4. 퇴고✅</h3>
+          <div class="content-section__body">
+            <p>다 쓴 글은 문장을 다듬고, 내용이 맞는지 확인한 뒤 제출하세요.</p>
+            <h4>예시 프롬프트 · 문장 다듬기</h4>
+            <div class="prompt-box">
+              <p class="prompt-box__text">
+아래 글의 뜻은 바꾸지 말고 맞춤법, 어색한 문장, 반복되는 표현만 고쳐 줘.
+'원래 문장 | 고친 문장 | 고친 이유' 표로 정리해 줘.
+
+(글 붙여넣기)
+              </p>
+              <button type="button" class="btn btn--primary" data-copy>복사하기</button>
+            </div>
+            <h4>사실 확인하기</h4>
+            <p>AI가 자신 있게 말해도 틀릴 수 있어요. 글에 들어간 숫자, 인용, 사실은 원래 자료와 하나씩 맞춰 보세요. AI가 만든 문장을 그대로 내지 말고 내 생각과 내 말로 다시 쓰세요. 결과물에 대한 책임은 나에게 있어요.</p>
+
+            <h4>예시 프롬프트 · AI 사용 밝히기</h4>
+
+            <div class="prompt-box prompt-box--fill">
+              <p class="prompt-box__text">
+이번 {{과제 종류}}에서 내가 AI를 어떻게 썼는지 과제 끝에 붙일 짧은 설명을 써 줘.
+사용한 AI와 날짜: {{AI 이름, 사용 날짜}}
+AI를 쓴 곳: (예: 주제 정하기, 논문 요약, 문장 다듬기)
+직접 한 것: (예: 자료 확인, 초안 작성, 최종 수정)
+과장 없이 사실 그대로, 3문장 이내로 써 줘.
+              </p>
+              <button type="button" class="btn btn--primary" data-fill-copy>복사하기</button>
+            </div>
+         </div>
+       </li>
+      </ol>
+      </section>
+
+      <!-- 3. 추천 AI 도구: 추천 AI 카드(Box 기본 + 바로가기 Button small) -->
+<section class="section" id="ai-tools">
+      <h2 class="section__heading section__heading--lg">추천 AI 도구와 검사 도구</h2>
+      <ul class="grid-2" role="list">
+        <li class="ai-tool-card">
+          <div class="ai-tool-card__logo"><img src="/images/icons/perplexity.png" alt="" width="32" height="32"></div>
+          <div class="ai-tool-card__text">
+            <h3 class="ai-tool-card__name">Perplexity AI</h3>
+            <p class="ai-tool-card__desc">주제 관련 최신 자료·논문 빠르게 수집</p>
+          </div>
+          <a class="btn btn--small" href="https://www.perplexity.ai/" aria-label="Perplexity AI 바로가기">바로가기 ↗</a>
+        </li>
+        <li class="ai-tool-card">
+          <div class="ai-tool-card__logo"><img src="/images/icons/notebooklm.jpg" alt="" width="32" height="32"></div>
+          <div class="ai-tool-card__text">
+            <h3 class="ai-tool-card__name">NotebookLM</h3>
+            <p class="ai-tool-card__desc">논문 PDF 올려 핵심 내용 채팅으로 확인</p>
+          </div>
+          <a class="btn btn--small" href="https://notebooklm.google.com/" aria-label="NotebookLM 바로가기">바로가기 ↗</a>
+        </li>
+        <li class="ai-tool-card">
+          <div class="ai-tool-card__logo"><img src="/images/icons/claude.png" alt="" width="32" height="32"></div>
+          <div class="ai-tool-card__text">
+            <h3 class="ai-tool-card__name">Claude</h3>
+            <p class="ai-tool-card__desc">레포트 구조 설계 및 초안 작성</p>
+          </div>
+          <a class="btn btn--small" href="https://claude.ai/" aria-label="Claude 바로가기">바로가기 ↗</a>
+        </li>
+        <li class="ai-tool-card">
+          <div class="ai-tool-card__logo"><img src="/images/icons/chatgpt.png" alt="" width="32" height="32"></div>
+          <div class="ai-tool-card__text">
+            <h3 class="ai-tool-card__name">ChatGPT</h3>
+            <p class="ai-tool-card__desc">레포트 구조 설계 및 초안 작성</p>
+          </div>
+          <a class="btn btn--small" href="https://chatgpt.com/" aria-label="ChatGPT 바로가기">바로가기 ↗</a>
+        </li>
+        <li class="ai-tool-card">
+          <div class="ai-tool-card__logo"><img src="/images/icons/copykiller.jpg" alt="" width="32" height="32"></div>
+          <div class="ai-tool-card__text">
+            <h3 class="ai-tool-card__name">Copy Killer</h3>
+            <p class="ai-tool-card__desc">제출 전 표절률 확인</p>
+          </div>
+          <a class="btn btn--small" href="https://www.copykiller.com/" aria-label="Copy Killer 바로가기">바로가기 ↗</a>
+        </li>
+      </ul>
     </section>
 
-    <!-- 3. 추천 AI 도구: 추천 AI 카드(Box 기본 + 바로가기 Button small) -->
-    <section class="study-section" id="ai-tools">
-      <h2>추천 AI 도구</h2>
+    <section class="prompt-references" id="prompt-references" aria-label="프롬프트 작성 참고 자료">
+      <p>프롬프트 작성 참고 자료</p>
+      <ul role="list">
+        <li>이화여자대학교 중앙도서관 · <a href="https://lib2.ewha.ac.kr/ref/AI/%5B%EC%9D%B4%ED%99%94%EC%97%AC%EB%8C%80%20%EB%8F%84%EC%84%9C%EA%B4%80%5D%20%EC%97%B0%EA%B5%AC%EC%9E%90%EB%A5%BC%20%EC%9C%84%ED%95%9C%20%EC%83%9D%EC%84%B1%ED%98%95%20AI%20%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8%20%ED%8C%A9.html">연구자를 위한 생성형 AI 프롬프트 팩</a></li>
+        <li>OpenAI Academy · <a href="https://openai.com/ko-KR/academy/writing/">ChatGPT를 활용한 글쓰기</a></li>
+        <li>Maastricht University Library · <a href="https://www.maastrichtuniversity.nl/sites/default/files/2024-09/Give%20Feedbck%20%28very%20broad%29.pdf">AI Prompt Library — Give feedback (very broad)</a></li>
+        <li>Coventry University Library · <a href="https://libguides.coventry.ac.uk/studyingwithai/Exampleprompts">Studying with AI: Example Prompts</a></li>
+        <li>Anthropic · <a href="https://claude.com/ko/solutions/education">고등교육을 위한 Claude — 학생 샘플 프롬프트</a></li>
+      </ul>
     </section>
-  </main>
+    </main>
 
-  <!-- 공통 컴포넌트: Footer -->
-  <footer id="footer"></footer>
+    <!-- 공통 컴포넌트: Footer -->
+    <footer id="footer"></footer>
 
-  <script type="module" src="/src/pages/study-detail.js"></script>
-</body>
+    <script type="module" src="/src/pages/study-detail.js"></script>
+  </body>
 </html>

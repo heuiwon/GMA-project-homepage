@@ -10,5 +10,9 @@
   },
   "devDependencies": {
     "vite": "8.3.8"
+  },
+  "dependencies": {
+    "mustache": "^4.2.0",
+    "tocbot": "^4.36.8"
   }
 }

@@ -4,6 +4,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>홈 | AIMaster</title>
+
+    <!-- 처음 방문이면 온보딩으로 한 번만 이동
+         - 이동하기 전에 "봤음"을 저장 → 다음부터는 홈이 바로 열림
+         - 홈 화면이 잠깐 보이지 않도록 CSS·본문보다 먼저 실행 -->
+    <script>
+      try {
+        if (localStorage.getItem("gma-onboarding-done") !== "true") {
+          localStorage.setItem("gma-onboarding-done", "true");
+          location.replace("/pages/onboarding.html");
+        }
+      } catch (e) {
+        /* localStorage를 못 쓰는 환경이면 그냥 홈을 보여줌 */
+      }
+    </script>
+
     <link rel="stylesheet" href="/src/styles/reset.css" />
     <link rel="stylesheet" href="/src/styles/variables.css" />
     <link rel="stylesheet" href="/src/styles/components.css" />
@@ -35,7 +50,7 @@
         <!-- 카드 1. AI 단계학습 -->
         <article class="feature-card feature-card--lg">
           <div class="feature-card__icon">
-            <img src="/images/icons/book.png" alt="" width="75" height="75" />
+            <img src="/images/icons/book.svg" alt="" width="75" height="75" />
           </div>
           <h2 class="feature-card__title">AI 단계학습</h2>
           <p class="feature-card__desc">
@@ -53,7 +68,7 @@
         <article class="feature-card feature-card--lg">
           <div class="feature-card__icon">
             <img
-              src="/images/icons/graduate-cap.png"
+              src="/images/icons/graduate-cap.svg"
               alt=""
               width="75"
               height="75"
