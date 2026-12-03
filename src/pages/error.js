@@ -5,7 +5,7 @@
 import "../common.js";
 import { createButton } from "../components/button.js";
 
-const HOME_URL = "/index.html";
+const HOME_URL = `${import.meta.env.BASE_URL}index.html`;
 
 document.getElementById("error-actions").append(
   createButton({ label: "다시 시도하기", variant: "primary", onClick: retry }),
