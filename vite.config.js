@@ -26,4 +26,5 @@ export default defineConfig({
       },
     },
   },
+  base: "/GMA-project-homepage/",
 });
