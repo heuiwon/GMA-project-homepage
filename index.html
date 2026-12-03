@@ -12,7 +12,7 @@
       try {
         if (localStorage.getItem("gma-onboarding-done") !== "true") {
           localStorage.setItem("gma-onboarding-done", "true");
-          location.replace("/pages/onboarding.html");
+          location.replace("./pages/onboarding.html");
         }
       } catch (e) {
         /* localStorage를 못 쓰는 환경이면 그냥 홈을 보여줌 */
