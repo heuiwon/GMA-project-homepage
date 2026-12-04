@@ -35,3 +35,9 @@ body {
 body > main {
   flex: 1;
 }
+
+#header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 3;
+}
