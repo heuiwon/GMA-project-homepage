@@ -1,19 +1,52 @@
-# AIMaster (GMA+)
+# AIMaster (GMA+) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
-비전공 대학생을 위한 AI 사용법 안내 웹사이트입니다.
+## 프로젝트 목표
+
+대학생을 위한 AI 교육 플랫폼 웹사이트입니다.
 AI 기본 개념부터 심화 기능까지 5단계로 배우는 **AI 단계학습**과, 대학 생활 상황별로 AI 쓰는 법을 알려주는 **학업에 활용하기**로 구성됩니다.
 
 - 기술 스택: HTML / CSS / JavaScript, 빌드 도구 Vite (멀티 페이지)
 - 디자인: Figma `AIMASTER` › UI Design | 화면 설계
 
 ## 실행 방법
+### 웹에서 바로 실행하기
+별도의 설치 없이 아래 주소로 접속하면 PC, 모바일 어디서든 바로 이용할 수 있습니다.
+https://heuiwon.github.io/GMA-project-homepage/
+
+### 로컬 환경에서 직접 실행하기
+로컬 서버에서 실행하려면 아래 명령어를 입력하세요.
 
 ```bash
-npm install -D vite   # 처음 한 번 (package.json에 vite가 추가됨)
-npm run dev           # 개발 서버
-npm run build         # 배포용 빌드 (dist/)
-npm run preview       # 빌드 결과 미리보기
+npm install           # 의존성 패키지 설치 (처음 한 번)
+npm run dev           # 개발 서버 실행
 ```
+
+## 실행 화면
+
+- 메인 홈 화면
+<img width="1470" height="785" alt="스크린샷 2026-12-05 오후 8 29 33" src="https://github.com/user-attachments/assets/cdc4ca41-ba31-40a5-aa74-cfb1946709b6" />
+
+- 단계별 학습 홈 화면
+<img width="1470" height="805" alt="스크린샷 2026-12-05 오후 8 30 01" src="https://github.com/user-attachments/assets/f3e68254-ff71-4cc1-8b6a-13fc009a8548" />
+
+- 단계별 학습 상세 화면
+<img width="1470" height="805" alt="스크린샷 2026-12-05 오후 8 31 10" src="https://github.com/user-attachments/assets/1617937e-52f5-4c23-857a-b56769fcf801" />
+
+- 학업에 활용하기 홈 화면
+<img width="1470" height="782" alt="스크린샷 2026-12-05 오후 8 30 27" src="https://github.com/user-attachments/assets/577d53e4-4517-4dd2-8ef4-a98b7bc7b610" />
+
+- 학업에 활용하기 상세 화면
+<img width="1470" height="804" alt="스크린샷 2026-12-05 오후 8 31 24" src="https://github.com/user-attachments/assets/d20a13ca-0834-45d9-a4c1-8a89ae724c4f" />
+
+## 기여 방법
+버그 제보나 기능 개선 제안을 환영합니다.
+1. 새로운 작업 브랜치 생성
+2. 기존 HTML/CSS/JS 코드 스타일을 준수하여 수정
+3. 변경 사항 커밋([feat]: 설명)한 후 PR 요청
+
+## 라이선스
+이 프로젝트는 MIT License에 따라 배포됩니다. 자세한 내용은 [LICENSE](./LICENSE) 파일을 참고하세요.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
 ## 파일 구조
 
