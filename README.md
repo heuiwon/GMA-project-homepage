@@ -23,20 +23,26 @@ npm run dev           # 개발 서버 실행
 
 ## 실행 화면
 
-- 메인 홈 화면
-<img width="1470" height="785" alt="스크린샷 2026-12-05 오후 8 29 33" src="https://github.com/user-attachments/assets/cdc4ca41-ba31-40a5-aa74-cfb1946709b6" />
+1. 메인 홈 화면: 홈에서 원하는 학습을 시작해요
+- AI가 처음이라면 ‘AI 단계학습’의 시작하기를 눌러 보세요.
+- 바로 활용하고 싶다면 ‘학업에 활용하기’의 둘러보기를 선택해요.
+<img width="1470" height="777" alt="스크린샷 2026-12-05 오후 9 55 05" src="https://github.com/user-attachments/assets/738ab43a-c00d-4255-a92e-d92c4361b601" />
 
-- 단계별 학습 홈 화면
-<img width="1470" height="805" alt="스크린샷 2026-12-05 오후 8 30 01" src="https://github.com/user-attachments/assets/f3e68254-ff71-4cc1-8b6a-13fc009a8548" />
+2-1. 단계별 학습 홈 화면: AI를 5단계로 차근차근 배워요
+- AI 개념부터 활용까지 5단계를 순서대로 학습해 보세요.
+- 완료 표시와 내 진행률을 확인하고, 이어서 학습할 수 있어요.
+<img width="1456" height="801" alt="스크린샷 2026-12-05 오후 9 55 32" src="https://github.com/user-attachments/assets/96adeaed-82c9-4db1-869f-c2bf42b686f1" />
 
-- 단계별 학습 상세 화면
-<img width="1470" height="805" alt="스크린샷 2026-12-05 오후 8 31 10" src="https://github.com/user-attachments/assets/1617937e-52f5-4c23-857a-b56769fcf801" />
+2-2. 단계별 학습 상세 화면
+<img width="1456" height="801" alt="스크린샷 2026-12-05 오후 9 56 04" src="https://github.com/user-attachments/assets/8d181a33-c5a8-4de3-b3f5-b49995864be1" />
 
-- 학업에 활용하기 홈 화면
-<img width="1470" height="782" alt="스크린샷 2026-12-05 오후 8 30 27" src="https://github.com/user-attachments/assets/577d53e4-4517-4dd2-8ef4-a98b7bc7b610" />
+3-1. 학업에 활용하기 홈 화면: 학업에 필요한 AI 활용법을 찾아요
+- 학습·과제·발표 중 필요한 상황을 골라 활용법을 확인해요.
+- 예시 프롬프트를 복사해 바꾸고, 추천 AI에서 활용해 보세요.
+<img width="1470" height="780" alt="스크린샷 2026-12-05 오후 9 56 41" src="https://github.com/user-attachments/assets/bac7f5ff-7ed2-4fc7-b921-8189c5786666" />
 
-- 학업에 활용하기 상세 화면
-<img width="1470" height="804" alt="스크린샷 2026-12-05 오후 8 31 24" src="https://github.com/user-attachments/assets/d20a13ca-0834-45d9-a4c1-8a89ae724c4f" />
+3-2. 학업에 활용하기 상세 화면
+<img width="1456" height="801" alt="스크린샷 2026-12-05 오후 9 56 27" src="https://github.com/user-attachments/assets/e63ecbab-8097-4cb3-8225-ce880ce7d78d" />
 
 ## 기여 방법
 버그 제보나 기능 개선 제안을 환영합니다.
@@ -52,6 +58,7 @@ npm run dev           # 개발 서버 실행
 
 ```
 GMA-project-homepage/
+├── LICENSE.md
 ├── README.md
 ├── package.json
 ├── vite.config.js             # 멀티 페이지 등록 (새 페이지 만들면 여기에도 추가)
@@ -72,12 +79,14 @@ GMA-project-homepage/
 │       ├── math.html          # 수학 문제 풀이
 │       └── lecture.html       # 강의 이해 (+ 퀴즈 만들기)
 ├── src/
-│   ├── components/            # 공통 컴포넌트 (5개만)
+│   ├── common.js
+│   ├── components/            # 공통 컴포넌트
 │   │   ├── header.js
 │   │   ├── footer.js
 │   │   ├── button.js
 │   │   ├── box.js
-│   │   └── tag.js
+│   │   ├── tag.js
+│   │   └── prompt-box.js
 │   ├── pages/                 # 페이지별 스크립트
 │   │   ├── home.js
 │   │   ├── onboarding.js
@@ -90,17 +99,22 @@ GMA-project-homepage/
 │   │   ├── reset.css
 │   │   ├── variables.css      # 색상·글꼴·간격
 │   │   ├── components.css     # 공통 컴포넌트 스타일
-│   │   └── pages/             # home, onboarding, error, learn, step, study
+│   │   ├── pages/             # home, onboarding, error, learn, step, study
+│   │   └── components/        # ai-tool-card, box, button, content-section, error-message, feature-card, footer, header, hero, layout, notice-banner, onboarding, progress, prompt-box, step-item, tag
 │   └── utils/
 │       └── progress.js        # 학습 진행률 저장 (localStorage)
 └── public/
     └── images/
+        ├── icons/
+        ├── onboarding/
+        ├── hero-logo.png
         └── logo.png
+
 ```
 
 ## 공통 컴포넌트
 
-공통 컴포넌트는 최대한 줄이기로 했습니다. 아래 5개만 공통으로 만들고, 나머지는 각 페이지에서 만듭니다.
+공통 컴포넌트는 최대한 줄이기로 했습니다. 아래 6개만 공통으로 만들고, 나머지는 각 페이지에서 만듭니다.
 
 | 컴포넌트 | 파일 | 변형(variant) | 쓰이는 곳 |
 | --- | --- | --- | --- |
@@ -109,8 +123,9 @@ GMA-project-homepage/
 | Button | `button.js` | `primary`(채움) / `outline`(테두리) / `small`(바로가기 ↗) | 거의 전체 화면 |
 | Box | `box.js` | `default`(흰 배경 + 테두리) / `light`(연한 배경) | 섹션 카드, 예시 프롬프트, 윤리 지침 안내 등 |
 | Tag | `tag.js` | `done`(학습 완료) / `doing`(진행 중) / `before`(학습 전) | 단계학습 목록 |
+| Prompt-box | `prompt-box.js` | `fill`(빈칸 입력 후 복사) | 학업에 활용하기 상세 화면 |
 
-**공통으로 만들지 않는 것 (페이지 전용):** 단계 항목, 기능·분야 카드, 진행률 카드, 예시 프롬프트 블록, 추천 AI 카드, 온보딩 카드, 페이지 표시(점), 경로 표시, 오류 안내
+**공통으로 만들지 않는 것 (페이지 전용):** 단계 항목, 기능·분야 카드, 진행률 카드, 추천 AI 카드, 온보딩 카드, 페이지 표시(점), 경로 표시, 오류 안내
 
 ## 페이지 구성
 
@@ -126,8 +141,8 @@ GMA-project-homepage/
 
 ## 아직 정해야 할 것
 
-- [ ] 학업에 활용하기 분야 확정 (지금은 노션 "후보 2" 기준: 글쓰기 / 수학 문제 풀이 / 강의 이해 — 피그마 카드 이름도 맞춰 바꿔야 함)
-- [ ] 버튼 크기 몇 종류로 통일할지
-- [ ] 색상·글꼴 값 (`variables.css`에 피그마 값 채우기)
-- [ ] Footer 링크 이동 위치
-- [ ] 온보딩 장 수 (피그마 4장 / 노션 3페이지 + 윤리 지침)
+- [x] 학업에 활용하기 분야 확정 (지금은 노션 "후보 2" 기준: 글쓰기 / 수학 문제 풀이 / 강의 이해 — 피그마 카드 이름도 맞춰 바꿔야 함)
+- [x] 버튼 크기 몇 종류로 통일할지
+- [x] 색상·글꼴 값 (`variables.css`에 피그마 값 채우기)
+- [x] Footer 링크 이동 위치
+- [x] 온보딩 장 수 (피그마 4장 / 노션 3페이지 + 윤리 지침)
