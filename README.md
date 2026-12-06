@@ -1,4 +1,4 @@
-# AIMaster (GMA+) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+# AIMaster (GMA+) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE.md)
 
 ## 프로젝트 목표
 
@@ -51,8 +51,8 @@ npm run dev           # 개발 서버 실행
 3. 변경 사항 커밋([feat]: 설명)한 후 PR 요청
 
 ## 라이선스
-이 프로젝트는 MIT License에 따라 배포됩니다. 자세한 내용은 [LICENSE](./LICENSE) 파일을 참고하세요.
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+이 프로젝트는 MIT License에 따라 배포됩니다. 자세한 내용은 [LICENSE](./LICENSE.md) 파일을 참고하세요.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE.md)
 
 ## 파일 구조
 
