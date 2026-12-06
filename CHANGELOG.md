@@ -3,6 +3,10 @@
 All notable changes to AIMaster are documented in this file.
 This project follows [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-06
+### Fixed
+- Blanks in example prompts no longer stretch too wide in browsers that don't support automatic resizing
+
 ## [1.0.0] - 2026-12-06
 ### Added
 - Home page introducing AIMaster with category cards
