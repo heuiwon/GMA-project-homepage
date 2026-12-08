@@ -41,6 +41,7 @@ function setupBox(box){
             input.className = 'prompt-box__input'; //css 스타일용 클래스
             input.dataset.key = value; //어떤 {{이름}}의 칸
             input.placeholder = value; //빈칸일 때 보이는 안내 문구
+            input.setAttribute('aria-label', value);  
             textE1.append(input);
         }
     }

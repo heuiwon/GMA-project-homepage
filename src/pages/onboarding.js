@@ -82,7 +82,7 @@ function createCard(step, index) {
   img.alt = step.alt;
   image.append(img);
 
-  const title = createElement("h2", "onboarding-card__title", step.title);
+  const title = createElement("h1", "onboarding-card__title", step.title);
 
   // 아래: 페이지 점 + 다음 / 시작하기
   const bottom = createElement("div", "onboarding-card__bottom");
