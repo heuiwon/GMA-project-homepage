@@ -52,6 +52,9 @@ npm run dev           # 개발 서버 실행
 
 ## 라이선스
 이 프로젝트는 MIT License에 따라 배포됩니다. 자세한 내용은 [LICENSE](./LICENSE.md) 파일을 참고하세요.
+
+이 프로젝트에서 사용한 오픈소스 라이브러리의 라이선스는 [THIRD_PARTY_NOTICES](./THIRD_PARTY_NOTICES.md)에서 확인할 수 있습니다.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE.md)
 
 ## 파일 구조
@@ -60,6 +63,7 @@ npm run dev           # 개발 서버 실행
 GMA-project-homepage/
 ├── LICENSE.md
 ├── README.md
+├── THIRD_PARTY_NOTICES.md
 ├── package.json
 ├── vite.config.js             # 멀티 페이지 등록 (새 페이지 만들면 여기에도 추가)
 ├── index.html                 # PAGE 1. Home
