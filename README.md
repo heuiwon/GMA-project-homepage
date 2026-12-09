@@ -14,9 +14,12 @@ AI 기본 개념부터 심화 기능까지 5단계로 배우는 **AI 단계학�
 https://heuiwon.github.io/GMA-project-homepage/
 
 ### 로컬 환경에서 직접 실행하기
-로컬 서버에서 실행하려면 아래 명령어를 입력하세요.
+로컬 서버에서 실행하려면 [Node.js](https://nodejs.org/) (LTS 버전 권장)가 설치되어 있어야 합니다.
+[Node.js](https://nodejs.org/)에서 Node.js 파일 설치 후, 프로젝트를 실행할 폴더로 이동해 아래 명령어를 입력하세요.
 
 ```bash
+git clone https://github.com/heuiwon/GMA-project-homepage.git
+cd GMA-project-homepage
 npm install           # 의존성 패키지 설치 (처음 한 번)
 npm run dev           # 개발 서버 실행
 ```
